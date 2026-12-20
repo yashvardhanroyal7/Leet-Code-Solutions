@@ -10,4 +10,6 @@ My accepted C++ submissions on LeetCode.
 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | 2026-12-17 | [C++](remove-element.cpp) |
 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | 2026-12-18 | [C++](search-insert-position.cpp) |
 
+| [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | 2026-12-19 | [C++](find-the-index-of-the-first-occurrence-in-a-string.cpp) |
+
 Solutions are preserved from my accepted submissions.
